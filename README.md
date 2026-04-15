@@ -202,4 +202,3 @@ Pre-labeled, drone-specific. Aerial perspective, small objects (people, cars fro
 2. **Deploy to edge**: ONNX Runtime on Jetson Nano or Raspberry Pi
 3. **Obstacle avoidance**: Add depth estimation head (depth-anything-v2) + YOLO detection = full stack
 4. **Multi-modal**: Combine RGB detection with thermal or LiDAR for nighttime avoidance
-# drone-vision
